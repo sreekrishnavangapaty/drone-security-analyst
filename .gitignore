@@ -50,7 +50,7 @@ htmlcov/
 # Model Cache
 .cache/
 huggingface/
-models/
+/models/
 
 # OS & Editor Files
 .DS_Store
