@@ -1,0 +1,23 @@
+# Core Data & Numerical Processing
+numpy>=1.26.0,<3.0.0
+pandas>=2.2.0,<3.0.0
+pillow>=10.3.0
+python-dotenv>=1.0.1
+pydantic>=2.7.0
+
+# Dashboard & Visualization
+streamlit>=1.36.0
+plotly>=5.22.0
+matplotlib>=3.9.0
+
+# Computer Vision (headless for cloud & local deployment)
+opencv-python-headless>=4.10.0
+
+# AI Agent Framework
+langchain>=0.2.10
+langchain-core>=0.2.20
+langchain-community>=0.2.10
+
+# Testing & QA
+pytest>=8.2.0
+pytest-cov>=5.0.0

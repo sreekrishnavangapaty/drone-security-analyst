@@ -1,0 +1,6 @@
+# Optional local Vision-Language Model dependencies (for running Hugging Face BLIP locally)
+# Install after requirements.txt: pip install -r requirements-vlm.txt
+transformers>=4.42.0
+torch>=2.3.0
+timm>=1.0.0
+accelerate>=0.32.0

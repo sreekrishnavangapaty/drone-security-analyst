@@ -1,0 +1,60 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environment & Secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Local Databases & Runtime Artifacts
+data/*.db
+data/*.db-journal
+data/*.sqlite
+data/uploads/
+data/frames/
+data/sample_frames/*.png
+data/sample_frames/*.mp4
+!data/.gitkeep
+!data/sample_frames/.gitkeep
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Model Cache
+.cache/
+huggingface/
+models/
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
